@@ -13,11 +13,12 @@ Development documentation for working on the Squonk frontend codebase. This is a
     - Renovate
 4. Linting
 5. Formatting
-6. Testing
-7. Contributing
+6. Git Hooks for formatting and linting
+7. Testing
+8. Contributing
     - Conventional Commits
-8. Releases
-9. Architecture
+9. Releases
+10. Architecture
     - Framework: NextJS (pages)
     - UI: mui/material
     - form gen: RJSF
