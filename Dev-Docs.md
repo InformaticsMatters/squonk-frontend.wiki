@@ -18,3 +18,12 @@ Development documentation for working on the Squonk frontend codebase. This is a
     - Conventional Commits
 8. Releases
 9. Architecture
+    - Framework: NextJS (pages)
+    - UI: mui/material
+    - form gen: RJSF
+    - data fetching: tanstack/react-query
+    - forms: tanstack/react-form
+    - APIs: generated clients with orval (link to client gen repos)
+    - validation: zod
+    - state: jotai
+    - Error Handling: Sentry
